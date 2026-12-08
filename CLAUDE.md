@@ -47,7 +47,7 @@ terraform state show <resource>  # Show a specific resource's state
 
 - `main.tf` — Core resources: SNS topic, anomaly monitor/subscription, IAM policies
 - `variables.tf` — Input variables for region, environment, emails, thresholds, PagerDuty config
-- `provider.tf` — AWS provider version constraint (~>5.0) and S3 backend configuration
+- `provider.tf` — AWS provider version constraint (~> 6.0) and S3 backend configuration
 - `outputs.tf` — Exports SNS topic ARN for downstream references
 - `README.md` — User-facing documentation with Quick Start and module reference
 
