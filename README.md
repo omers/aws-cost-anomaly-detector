@@ -44,9 +44,9 @@ module "cost_anomaly_detection" {
 
 ## Prerequisites
 
-- Terraform v1.0+
+- Terraform v1.3.0+
 - AWS account with appropriate permissions
-- AWS provider v5.6.2 or later
+- AWS provider ~> 6.0
 
 ## PagerDuty Setup
 
@@ -60,13 +60,14 @@ module "cost_anomaly_detection" {
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | ~> 5.0 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.3.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | ~> 6.0 |
 
 ### Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | ~> 5.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | ~> 6.0 |
 
 ### Modules
 
